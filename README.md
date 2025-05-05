@@ -1,4 +1,6 @@
+<!---
 [![Build Status](https://travis-ci.com/pulp-platform/riscv.svg?branch=master)](https://travis-ci.com/pulp-platform/riscv)
+--->
 
 # OpenHW Group CORE-V CV32E40P RISC-V IP
 
@@ -11,6 +13,15 @@ by the [PULP platform](https://www.pulp-platform.org/) team until February 2020,
 when it has been contributed to [OpenHW Group](https://www.openhwgroup.org/).
 
 <p align="center"><img src="docs/images/CV32E40P_Block_Diagram.svg" width="750"></p>
+
+## Project Status
+![Static Badge](https://img.shields.io/badge/CV32E40P_v1.0.0-TRL--5-blue)
+![Static Badge](https://img.shields.io/badge/CV32E40P_v1.8.3-TRL--4-blue)
+
+For more information about the above status, please refer to the
+[OpenHW Foundation's use of Technical Readiness Levels](https://docs.google.com/presentation/d/1w5YBlMYj5PL3uOl4L6buamJwhjI0-_u7/edit?usp=sharing&ouid=112401338207375688045&rtpof=true&sd=true)
+and the [Core Versions](https://docs.openhwgroup.org/projects/cv32e40p-user-manual/en/latest/core_versions.html)
+chapter of the CV32E40P User Manual.
 
 ## Documentation
 
